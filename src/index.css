@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+
+    color-scheme: light dark;
+    color: rgba(2, 2, 2, 0.87);
+    background-color: var(--root-bg-color);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    --root-bg-color: #fdf4f4;
+    --nav-bg-color: #f5d94f;
+    --logo-color: white;
+    --text-color: black;
+    --link-active-underline: white;
+    --switch-bg-color: #d7cece;
+    --theme-bg-color: black;
+    --icon-link-bg-color: #fdf4f4;
+    --header-bg-color: #fdf4f4;
+    --stack-li-bg: #fdf4f4;
+    --stack-li-bg-hover: #f0e7e7;
+    --footer-link-border: rgb(103 103 103);
+}
+
+.dark {
+    --nav-bg-color: #333;
+    --logo-color: #ccc;
+    --text-color: #ccc;
+    --link-active-underline: #ccc;
+    --switch-bg-color: #555;
+    --theme-bg-color: white;
+    --header-bg-color: #131518;
+    --root-bg-color: #131518;
+    --icon-link-bg-color: #ccc;
+    --stack-li-bg: rgb(204 204 204);
+    --stack-li-bg-hover: rgb(173, 173, 173);
+    --footer-link-bg-hover: rgb(103 103 103);
+    /* --footer-link-bg-hover: rgb(255, 252, 252); */
+}
